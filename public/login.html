@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | AST_SPACE</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="bg-orbs">
+    <main class="container center-card">
+      <section class="card auth-layout reveal-up">
+        <div class="auth-card">
+          <h2>Welcome back to AST_SPACE</h2>
+          <form id="loginForm" class="form">
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Password
+              <input type="password" name="password" required />
+            </label>
+            <button class="btn" type="submit">Login</button>
+            <p id="message"></p>
+          </form>
+          <p>New user? <a href="/signup.html">Create account</a></p>
+        </div>
+        <img class="auth-image float" src="/assets/auth-illustration.svg" alt="Login illustration" />
+      </section>
+    </main>
+    <script src="/auth.js"></script>
+  </body>
+</html>

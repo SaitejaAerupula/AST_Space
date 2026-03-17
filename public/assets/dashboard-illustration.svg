@@ -1,0 +1,21 @@
+<svg width="520" height="380" viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="d1" x1="30" y1="20" x2="470" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C8DFF"/>
+      <stop offset="1" stop-color="#A95CFF"/>
+    </linearGradient>
+    <linearGradient id="d2" x1="140" y1="160" x2="370" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD7EE"/>
+      <stop offset="1" stop-color="#FFE8A9"/>
+    </linearGradient>
+  </defs>
+  <rect x="30" y="20" width="460" height="320" rx="30" fill="url(#d1)"/>
+  <rect x="72" y="62" width="376" height="236" rx="20" fill="#FFFFFF" fill-opacity="0.2"/>
+  <rect x="102" y="102" width="184" height="24" rx="10" fill="#FFFFFF" fill-opacity="0.75"/>
+  <rect x="102" y="136" width="314" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.5"/>
+  <rect x="102" y="158" width="276" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.35"/>
+  <rect x="102" y="192" width="98" height="72" rx="14" fill="#FFFFFF"/>
+  <rect x="210" y="192" width="98" height="72" rx="14" fill="#E9E5FF"/>
+  <rect x="318" y="192" width="98" height="72" rx="14" fill="url(#d2)"/>
+  <path d="M408 34L420 60L448 64L426 82L432 110L408 96L384 110L390 82L368 64L396 60L408 34Z" fill="#FFEB89"/>
+</svg>

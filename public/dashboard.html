@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | AST_SPACE</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="bg-orbs">
+    <main class="container">
+      <header class="topbar reveal-up">
+        <h1>AST_SPACE</h1>
+        <button id="logoutBtn" class="btn btn-light">Logout</button>
+      </header>
+
+      <section class="card welcome-layout reveal-up delay-1">
+        <div>
+          <h2 id="welcomeText">Welcome</h2>
+          <p id="quoteText">Daily quote loading...</p>
+        </div>
+        <img class="dashboard-image float" src="/assets/dashboard-illustration.svg" alt="Daily learning illustration" />
+      </section>
+
+      <section class="card stats-grid reveal-up delay-2">
+        <div>
+          <h3>Current Streak</h3>
+          <p id="currentStreak">0 days</p>
+        </div>
+        <div>
+          <h3>Best Streak</h3>
+          <p id="bestStreak">0 days</p>
+        </div>
+        <div>
+          <h3>Total Days Since Join</h3>
+          <p id="totalDays">0 days</p>
+        </div>
+      </section>
+
+      <section class="card reveal-up delay-3">
+        <h3>Aptitude Section</h3>
+        <div id="aptitudeLinks" class="link-grid"></div>
+      </section>
+
+      <section class="card reveal-up delay-3">
+        <h3>Coding Section</h3>
+        <div id="codingLinks" class="link-grid"></div>
+      </section>
+
+      <section class="card reveal-up delay-3">
+        <h3>Communication Section</h3>
+        <div id="communicationLinks" class="link-grid"></div>
+      </section>
+
+      <section class="card reveal-up delay-3">
+        <h3>Your Network & Jobs</h3>
+        <div id="networkLinks" class="link-grid"></div>
+      </section>
+    </main>
+
+    <script src="/dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+node_modules/
+.env
+ast_space.db
+npm-debug.log*
